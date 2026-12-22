@@ -8152,7 +8152,7 @@ function renderLicensing(){
           <button class="iact del-t" data-larm="${esc(r.id)}">Remove</button>
           ${LA_CONFIRM === r.id ? `<div class="confirm">
             <p>Remove ${esc(r.name)} from BOM scope?</p>
-            <p>All of its BOM data (SBOM, CBOM, AI BOM and QBOM, every version) will be permanently deleted from the server.</p>
+            <p>All of its BOM data (SBOM, CBOM and AI BOM, every version) will be permanently deleted from the server.</p>
             <div class="row"><button class="btn sm" data-larmno="1">Cancel</button>
               <button class="btn sm danger" data-larmyes="${esc(r.id)}">Remove</button></div></div>` : ""}
         </div></td></tr>`).join("")}</tbody></table></div>`;
